@@ -1,0 +1,826 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: arial;
+}
+
+
+header {
+    height: 106px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: rgb(245, 246, 247);
+    box-shadow: 1px 1px 10px black;
+}
+.logo>img {
+height: 60px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.logo>span>a   {
+    font-size: 17px;
+    font-weight:700;
+    letter-spacing: 1px;
+    color: #000;
+    text-decoration: none;
+}
+.bu>span>a{
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #000;
+}
+.bu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.b1 {
+    width: 90px;
+    font-size: 17px;
+    padding: 5px;
+    border-radius: 999px;
+    font-weight: 700;
+}
+.b2 {
+    width: 100px;
+    font-size: 17px;
+    padding: 5px;
+    border-radius: 999px;
+    font-weight: 700;
+    color: #fff;
+    background-color: #000;
+}
+.b1:hover {
+    background-color: #dbd8d8;
+    cursor: pointer;
+}
+.b2:hover {
+    background-color: #3b3939f5;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.order {
+    background-color: #32462F;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.order-iner {
+    color: #fff;
+    font-family: sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    display: flex;
+    gap: 30px;
+    display: flex;
+    align-items: center;
+}
+.order-iner>button {
+    border-radius: 999px;
+    border: 2px solid #ffffff;
+    background-color: transparent;
+    width: 170px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 10px;
+}
+/*end header*/
+
+/*hero section*/
+
+.main {
+    margin-top: 35px;
+    width: 100%;
+    display: flex;
+}
+.left {
+    height: 540px;
+    width: 50%;
+
+}
+.left>img {
+    height: 100%;
+    width: 100%;
+}
+.right {
+    width: 50%;
+    background-color: #9E0025;
+    height: 540px;
+    display: flex;
+    align-items: center;
+   
+}
+.iner {
+     display: flex;
+    flex-direction: column;
+    width: 85%;
+    align-items: center;
+    justify-content: center;
+    margin-left: 9%;
+}
+.iner>span {
+    width: 70%;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 35px;
+    color: #ffffff;
+}
+
+.iner>h1 {
+    width:100%;
+    text-align: center;
+    font-size: 48px;
+    line-height: 47px;
+    color: #ffffff;
+}
+.iner>button {
+    width: 250px;
+    text-align: center;
+    font-size: 17px;
+    line-height: 35px;
+    color: #ffffff;
+    font-weight: 700;
+    background-color: transparent;
+    border: 1px solid #ffffff;
+    border-radius: 999px;
+    padding: 3px 5px;
+    margin-top: 15px;
+}
+.rights {
+    width: 50%;
+    background-color: #006241;
+    height: 540px;
+    display: flex;
+    align-items: center;
+   
+}
+
+
+
+.paragraph {
+    border-bottom: 2px solid #DCDCDC;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.paragraph>span {
+    width: 700px;
+    text-align: center;
+    margin: 30px 0px;
+    line-height: 25px;
+}
+.paragraph>span>a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+    
+}
+.foot {
+    height: 70px;
+    background-color: #32462F;
+    color: #ffffff;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+
+.forem {
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+.form {
+    width: 40%;
+    height: 40vw;
+    border: 1px solid white;
+    background-color: #ffffff;
+    z-index: -1;
+
+}
+.map {
+    width: 60%;
+    height: 40vw;
+}
+.map>iframe {
+    height: 100%;
+    width: 100%;
+}
+.sa {
+    width: 70%;
+    margin:90px auto;
+}
+.sa>input {
+    width: 230px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 8px;
+}
+.sa>button {
+    width: 100px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+/* --- RESPONSIVENESS (Mobile/Tablet Viewports) --- */
+
+/* For screens up to 1024px (e.g., small laptops, large tablets) */
+@media (max-width: 1024px) {
+    /* Adjust main content containers */
+    .hero, .order {
+        padding: 0 15px; /* Add some side padding */
+    }
+
+    /* Adjust order and hero block content width for smaller screens */
+    .lefts, .rights {
+        height: auto;
+        padding: 40px 20px;
+    }
+    
+    .lefts > .iner {
+        width: 100%;
+        text-align: center;
+        padding-right: 0;
+    }
+
+    .rights > .iner {
+        width: 100%;
+        text-align: center;
+    }
+
+    .iner > h1 {
+        font-size: 30px;
+    }
+
+    .paragraph > span {
+        width: 90%; /* Allow paragraph to take more width */
+    }
+}
+
+
+/* For screens up to 768px (e.g., most tablets) */
+@media (max-width: 768px) {
+    /* Header adjustments */
+    header {
+        height: auto;
+        padding: 15px 20px;
+        flex-direction: column; /* Stack logo/nav and buttons vertically */
+        align-items: flex-start;
+    }
+
+    .logo {
+        gap: 15px;
+        margin-bottom: 10px;
+        flex-wrap: wrap; /* Allow navigation links to wrap */
+    }
+
+    .logo > span > a {
+        font-size: 15px;
+    }
+
+    .bu {
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    .bu > span > a {
+        font-size: 15px;
+    }
+
+    .b1, .b2 {
+        width: 80px;
+        font-size: 14px;
+        line-height: 30px;
+    }
+    
+    /* Main Content Sections */
+    .hero, .order {
+        flex-direction: column; /* Stack the left and right sides */
+    }
+
+    .lefts, .rights {
+        width: 100%; /* Full width for stacked sections */
+        height: auto; /* Auto height */
+    }
+
+    .lefts > img, .rights > img {
+        height: auto; /* Image should scale */
+        max-width: 100%;
+    }
+
+    .lefts, .rights {
+        padding: 30px 20px; /* Reduced padding */
+    }
+
+    .iner > h1 {
+        font-size: 28px;
+    }
+
+    .iner > span {
+        font-size: 17px;
+    }
+
+    .iner > button {
+        width: 200px;
+    }
+
+    /* Find Store Page (find.html) */
+    .forem {
+        flex-direction: column;
+    }
+
+    .form {
+        width: 100%;
+        padding: 20px;
+    }
+    .map {
+        width: 100%;
+        height: 400px; /* Set a fixed height for the map on mobile */
+    }
+    .map > iframe {
+        height: 100%;
+    }
+
+    /* Paragraph/Footer */
+    .paragraph > span {
+        width: 95%;
+        text-align: left;
+    }
+    
+    .foot > .rights {
+        height: auto;
+    }
+}
+
+/* For screens up to 480px (e.g., mobile phones) */
+@media (max-width: 480px) {
+    /* Header/Nav adjustments */
+    .logo > span:not(:first-child) {
+        display: none; /* Hide 'REWARDS' and 'GIFT CARDS' to save space */
+    }
+    
+    .bu {
+        flex-direction: column; /* Stack 'Find a store' and buttons */
+        align-items: flex-start;
+        width: 100%;
+    }
+    
+    .bu > span {
+        margin-bottom: 10px;
+    }
+
+    .b1, .b2 {
+        width: 100px; /* Make buttons a bit wider */
+    }
+
+    /* Smaller text and buttons for main sections */
+    .iner > h1 {
+        font-size: 24px;
+    }
+
+    .iner > span {
+        font-size: 16px;
+    }
+
+    /* Find Store Page (find.html) */
+    .sa > h1 {
+        font-size: 24px;
+    }
+    .sa > input {
+        width: 90%;
+    }
+    .sa > button {
+        width: 90%;
+    }
+}
+
+/* Original: */
+/* .order {
+    height: 540px;
+    display: flex;
+} */
+
+/* Change to: */
+.order, .hero {
+    max-height: 540px; /* Use min-height instead of height */
+    display: flex;
+    flex-wrap: wrap; /* Allows stacking on smaller screens */
+}
+.lefts>img, .rights>img {
+    width: 100%; /* Important: Makes images fluid */
+    height: 100%;
+    object-fit: cover;
+}
+.map > iframe {
+    width: 100%;
+    height: 540px; /* Will be overridden by media query */
+}
+
+/* --- Global Styles --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: arial;
+}
+
+/* --- Header --- */
+header {
+    height: 106px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: rgb(245, 246, 247);
+    box-shadow: 1px 1px 10px black;
+    flex-wrap: wrap; /* Added for responsiveness */
+}
+.logo>img {
+    height: 60px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Added for responsiveness */
+}
+.logo>span>a {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #000;
+    text-decoration: none;
+}
+.bu>span>a {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #000;
+}
+.bu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.b1 {
+    width: 90px;
+    font-size: 17px;
+    padding: 5px;
+    border-radius: 999px;
+    font-weight: 700;
+}
+.b2 {
+    width: 100px;
+    font-size: 17px;
+    padding: 5px;
+    border-radius: 999px;
+    font-weight: 700;
+    color: #fff;
+    background-color: #000;
+}
+.b1:hover {
+    background-color: #dbd8d8;
+    cursor: pointer;
+}
+.b2:hover {
+    background-color: #3b3939f5;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.order {
+    background-color: #32462F;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap; /* Added for responsiveness */
+    padding: 15px; /* Added for responsiveness */
+}
+.order-iner {
+    color: #fff;
+    font-family: sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap; /* Added for responsiveness */
+    justify-content: center;
+}
+.order-iner>button {
+    border-radius: 999px;
+    border: 2px solid #ffffff;
+    background-color: transparent;
+    width: 170px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 10px;
+    flex-shrink: 0; /* Keep button from shrinking */
+}
+/* end header */
+
+/* hero section */
+
+.main {
+    margin-top: 35px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap; /* Allows sections to stack */
+}
+.left {
+    min-height: 400px; /* Use min-height */
+    height: auto;
+    width: 50%; /* Default desktop width */
+}
+.left>img {
+    height: 100%;
+    width: 100%; /* Important for image responsiveness */
+    object-fit: cover; /* Ensures image covers the area without distortion */
+}
+.right {
+    width: 50%; /* Default desktop width */
+    background-color: #9E0025;
+    min-height: 400px; /* Use min-height */
+    height: auto;
+    display: flex;
+    align-items: center;
+    padding: 40px 0; /* Add vertical padding for content */
+}
+.iner {
+    display: flex;
+    flex-direction: column;
+    width: 85%;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto; /* Center the inner content */
+    padding: 15px;
+}
+.iner>span {
+    width: 70%;
+    max-width: 500px; /* Limit max width for readability */
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 35px;
+    color: #ffffff;
+}
+
+.iner>h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 48px;
+    line-height: 47px;
+    color: #ffffff;
+}
+.iner>button {
+    width: 250px;
+    text-align: center;
+    font-size: 17px;
+    line-height: 35px;
+    color: #ffffff;
+    font-weight: 700;
+    background-color: transparent;
+    border: 1px solid #ffffff;
+    border-radius: 999px;
+    padding: 3px 5px;
+    margin-top: 15px;
+}
+/* Note: '.rights' is defined below but assumes the same structural layout as '.right' */
+.rights {
+    width: 50%;
+    background-color: #006241;
+    min-height: 400px; /* Use min-height */
+    height: auto;
+    display: flex;
+    align-items: center;
+    padding: 40px 0; /* Add vertical padding for content */
+}
+
+/* --- Paragraph Section --- */
+.paragraph {
+    border-bottom: 2px solid #DCDCDC;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 15px; /* Added padding */
+}
+.paragraph>span {
+    width: 700px;
+    max-width: 95%; /* Make it responsive */
+    text-align: center;
+    margin: 30px 0px;
+    line-height: 25px;
+}
+.paragraph>span>a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+}
+/* --- Footer --- */
+.foot {
+    height: 70px;
+    background-color: #32462F;
+    color: #ffffff;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    padding: 10px; /* Added padding */
+}
+
+/* --- Find Store Page (forem) --- */
+.forem {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap; /* Allows stacking on mobile */
+}
+.form {
+    width: 40%;
+    height: auto; /* Changed from fixed vw height */
+    min-height: 400px; /* Ensure minimum height */
+    border: 1px solid white;
+    background-color: #ffffff;
+    z-index: -1;
+}
+.map {
+    width: 60%;
+    height: auto; /* Changed from fixed vw height */
+    min-height: 400px; /* Ensure minimum height */
+}
+.map>iframe {
+    height: 100%;
+    width: 100%;
+}
+.sa {
+    width: 70%;
+    margin: 90px auto;
+    padding: 0 15px;
+}
+.sa>input {
+    width: 90%; /* Responsive width */
+    max-width: 300px; /* Limit max width */
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 8px;
+    display: block; /* Stack input/button */
+    margin-bottom: 10px;
+}
+.sa>button {
+    width: 100px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+
+/* --- RESPONSIVENESS (Media Queries) --- */
+
+/* For screens up to 1024px (Tablets/Small Laptops) */
+@media (max-width: 1024px) {
+    .iner>span {
+        width: 90%;
+    }
+    .iner>h1 {
+        font-size: 38px;
+        line-height: 42px;
+    }
+}
+
+
+/* For screens up to 768px (Most Tablets) */
+@media (max-width: 768px) {
+    /* Header adjustments */
+    header {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 20px;
+    }
+    .logo {
+        margin-bottom: 10px;
+    }
+    .bu {
+        margin-top: 10px;
+    }
+    
+    /* Order Section */
+    .order {
+        height: auto;
+        padding: 15px 10px;
+    }
+    .order-iner {
+        font-size: 20px;
+        gap: 15px;
+    }
+    
+    /* Main Hero Sections - Stacking Left and Right */
+    .main {
+        margin-top: 20px;
+    }
+    .left, .right, .rights {
+        width: 100%; /* Full width for stacking */
+        min-height: 350px; /* Ensure content is visible */
+        height: auto;
+    }
+    
+    /* Content adjustments */
+    .iner>h1 {
+        font-size: 30px;
+        line-height: 35px;
+    }
+    .iner>span {
+        font-size: 18px;
+        width: 85%;
+    }
+    .iner>button {
+        width: 220px;
+    }
+    
+    /* Paragraph */
+    .paragraph>span {
+        width: 95%;
+        text-align: left;
+    }
+    
+    /* Find Store Page */
+    .forem {
+        flex-direction: column;
+    }
+    .form, .map {
+        width: 100%;
+        height: 50vh; /* Set a relative height for map and form on mobile */
+    }
+    .sa {
+        margin: 40px auto;
+        width: 90%;
+    }
+    .sa>input {
+        max-width: 100%;
+    }
+}
+
+/* For screens up to 480px (Mobile Phones) */
+@media (max-width: 480px) {
+    /* Header/Nav adjustments */
+    .logo>span:nth-child(2), .logo>span:nth-child(3) {
+        display: none; /* Hide 'REWARDS' and 'GIFT CARDS' */
+    }
+    .bu {
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 10px;
+    }
+    .bu>span {
+        flex-grow: 1; /* Allow 'Find a store' link to take more space */
+    }
+    .b1, .b2 {
+        width: 80px;
+        font-size: 14px;
+        flex-shrink: 0;
+    }
+    
+    /* Order Section */
+    .order-iner {
+        font-size: 16px;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .order-iner>button {
+        width: 150px;
+        font-size: 16px;
+    }
+    
+    /* Content adjustments */
+    .iner>h1 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+    .iner>span {
+        font-size: 16px;
+        width: 100%;
+    }
+    .iner>button {
+        width: 180px;
+    }
+}
